@@ -1,0 +1,7 @@
+{
+  "name": "turn-cost",
+  "version": "0.1.0",
+  "description": "A line after each turn with its time, tokens, share of the 5-hour limit and cost; /turn-cost for session totals",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

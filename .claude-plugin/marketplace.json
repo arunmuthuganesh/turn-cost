@@ -1,0 +1,5 @@
+{
+  "name": "turn-cost",
+  "owner": { "name": "arunmuthuganesh" },
+  "plugins": [{ "name": "turn-cost", "source": "./" }]
+}
